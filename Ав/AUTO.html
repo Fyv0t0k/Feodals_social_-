@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Автокредит без переплат — памятка заёмщику</title>
+<link rel="stylesheet" href="AUTO.css">
+</head>
+<body>
+
+<!-- ============ НАВИГАЦИЯ ============ -->
+<header>
+  <div class="wrap nav">
+    <div class="logo"><span class="mark">₽</span> Автокредит: памятка</div>
+    <ul>
+      <li><a href="#steps">Шаги</a></li>
+      <li><a href="#calc">Калькулятор</a></li>
+      <li><a href="#criteria">Что сравнивать</a></li>
+      <li><a href="#traps">Ловушки</a></li>
+      <li><a href="#checklist">Чек-лист</a></li>
+      <li><a href="#faq">Вопросы</a></li>
+    </ul>
+
+    <!-- КНОПКА СКАЧИВАНИЯ ПАМЯТКИ -->
+    <button class="download-btn" id="downloadMemo" type="button" aria-haspopup="dialog" aria-controls="memoModal">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>
+      </svg>
+      <span class="download-btn__label">Скачать памятку</span>
+    </button>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Памятка заёмщику</span>
+      <h1>Автокредит: как взять и <span>не переплатить</span></h1>
+      <p class="lead">
+        Рекламная ставка — не то же самое, что реальная стоимость кредита.
+        Разберём по шагам, как выбрать банк, посчитать переплату и не купить
+        вместе с машиной пять лишних страховок.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#calc">Рассчитать переплату →</a>
+        <a class="btn btn-ghost" href="#checklist">Чек-лист перед подписанием</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Три признака любого кредита</h3>
+      <ul class="pill-list">
+        <li>
+          <span class="dot">1</span>
+          <div><b>Возвратность</b><small>Сумму обязательно нужно вернуть — это не доход, а долг.</small></div>
+        </li>
+        <li>
+          <span class="dot">2</span>
+          <div><b>Срочность</b><small>В договоре есть срок. Нарушил — получил санкции.</small></div>
+        </li>
+        <li>
+          <span class="dot">3</span>
+          <div><b>Платность</b><small>Процент — это «цена» денег, которую вы берёте в долг.</small></div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ШАГИ ============ -->
+<section id="steps">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Алгоритм</span>
+      <h2>8 шагов до выгодного автокредита</h2>
+      <p>Идите по порядку: сначала бюджет, потом машина, и только потом — банк. Не наоборот.</p>
+    </div>
+
+    <div class="steps">
+      <article class="step reveal">
+        <div class="step-num">1</div>
+        <div>
+          <h3>Посчитайте бюджет, а не мечту</h3>
+          <p>Ежемесячный платёж по кредиту не должен превышать 20–30 % дохода семьи. Вычтите из дохода ещё и КАСКО, ОСАГО, бензин, ТО, налог и парковку — машина стоит денег и после покупки.</p>
+          <span class="tip">Правило: платёж + содержание ≤ 30 % дохода</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step-num">2</div>
+        <div>
+          <h3>Накопите первый взнос</h3>
+          <p>Стандартный взнос — 10–20 % стоимости. Чем больше взнос, тем меньше тело кредита и тем ниже ставка. Взнос 30–50 % заметно сокращает переплату.</p>
+          <span class="tip">Взнос 20 % вместо 10 % экономит десятки тысяч рублей</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step-num">3</div>
+        <div>
+          <h3>Выберите автомобиль и продавца</h3>
+          <p>Сравните цену у официального дилера и на вторичном рынке. Учтите: на подержанные авто ставки обычно выше, а требования к возрасту и пробегу — жёстче.</p>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step-num">4</div>
+        <div>
+          <h3>Соберите 3–5 предложений банков</h3>
+          <p>Не соглашайтесь только на кредит «от салона» — там часто завышена ставка или спрятаны комиссии. Проверьте предложения Сбербанка, ВТБ, Альфа-Банка, Совкомбанка и других банков вашего города напрямую.</p>
+          <span class="tip">Салонное предложение — лишь один из вариантов</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step-num">5</div>
+        <div>
+          <h3>Считайте ПСК, а не «ставку от»</h3>
+          <p>ПСК (полная стоимость кредита) включает проценты и все обязательные платежи. Именно она показывает реальную цену денег. Рекламная ставка почти всегда ниже ПСК.</p>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step-num">6</div>
+        <div>
+          <h3>Разберитесь со страховками</h3>
+          <p>КАСКО — защита залога, и банк вправе её требовать. А вот страхование жизни, GAP, «сервисные карты» и помощь на дороге чаще всего добровольны — но влияют на ставку. Считайте оба варианта.</p>
+          <span class="tip">Отказ от навязанной страховки = пересчёт ставки</span>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step-num">7</div>
+        <div>
+          <h3>Прочитайте договор до подписания</h3>
+          <p>Проверьте: сумму кредита, ставку, полную стоимость, размер и график платежей, наличие комиссий, условия досрочного погашения и штрафы за просрочку.</p>
+        </div>
+      </article>
+
+      <article class="step reveal">
+        <div class="step-num">8</div>
+        <div>
+          <h3>Платите по графику и гасите досрочно</h3>
+          <p>Настройте автоплатёж с запасом в 2–3 дня. Если появились свободные деньги — вносите досрочно с уменьшением срока: так экономия на процентах максимальна.</p>
+          <span class="tip">Досрочное погашение по закону — без штрафов</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ КАЛЬКУЛЯТОР ============ -->
+<section id="calc">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Практика</span>
+      <h2>Калькулятор реальной переплаты</h2>
+      <p>Двигайте ползунки и смотрите, как меняется переплата. Это и есть главный аргумент при выборе банка.</p>
+    </div>
+
+    <div class="calc-wrap">
+      <div class="calc-card reveal">
+        <div class="field">
+          <div class="field-top">
+            <label for="price">Стоимость автомобиля</label>
+            <output id="priceOut">1 500 000 ₽</output>
+          </div>
+          <input type="range" id="price" class="range" min="300000" max="5000000" step="50000" value="1500000">
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <label for="down">Первоначальный взнос</label>
+            <output id="downOut">20 %</output>
+          </div>
+          <input type="range" id="down" class="range" min="0" max="70" step="5" value="20">
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <label for="rate">Процентная ставка</label>
+            <output id="rateOut">17 %</output>
+          </div>
+          <input type="range" id="rate" class="range" min="3" max="35" step="0.5" value="17">
+        </div>
+
+        <div class="field">
+          <div class="field-top">
+            <label for="term">Срок кредита</label>
+            <output id="termOut">5 лет</output>
+          </div>
+          <input type="range" id="term" class="range" min="1" max="7" step="1" value="5">
+        </div>
+
+        <label class="switch" for="kasko">
+          <input type="checkbox" id="kasko" checked>
+          <span>Учесть КАСКО (≈5 % от стоимости авто в год)</span>
+        </label>
+      </div>
+
+      <div class="result-card reveal">
+        <h3>Ежемесячный платёж</h3>
+        <div class="big-pay" id="monthly">— ₽<small>аннуитетный платёж</small></div>
+
+        <div class="res-rows">
+          <div class="res-row"><span>Сумма кредита</span><b id="loanSum">—</b></div>
+          <div class="res-row"><span>Выплаты по кредиту за весь срок</span><b id="totalPay">—</b></div>
+          <div class="res-row"><span>Переплата по процентам</span><b id="interest">—</b></div>
+          <div class="res-row"><span>КАСКО за весь срок</span><b id="kaskoSum">—</b></div>
+          <div class="res-row total"><span>Итого переплата</span><b id="overpay">—</b></div>
+        </div>
+
+        <div class="badge" id="ratioBadge">Переплата к сумме кредита: —</div>
+      </div>
+    </div>
+
+    <div class="formula reveal">
+      Формула аннуитетного платежа:
+      <code>P = S × r / (1 − (1 + r)<sup>−n</sup>)</code>,
+      где <code>S</code> — сумма кредита, <code>r</code> — ставка за месяц (годовая ÷ 12 ÷ 100),
+      <code>n</code> — число месяцев. Переплата = <code>P × n − S</code>.
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЧТО СРАВНИВАТЬ ============ -->
+<section id="criteria">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Сравнение банков</span>
+      <h2>Что сравнивать, а не что рекламируют</h2>
+      <p>Возьмите 4–5 банков и заполните по каждому эту таблицу. Значения берите с официальных сайтов на дату расчёта.</p>
+    </div>
+
+    <div class="table-scroll reveal">
+      <table>
+        <thead>
+          <tr>
+            <th>Критерий</th>
+            <th>Что именно смотреть</th>
+            <th>Почему это важно</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>ПСК</td>
+            <td>Полная стоимость кредита в процентах годовых — она указана в правом верхнем углу договора</td>
+            <td>Единственный показатель, который можно честно сравнивать между банками</td>
+          </tr>
+          <tr>
+            <td>Ставка</td>
+            <td>Диапазон «от … до» и условия получения минимальной ставки</td>
+            <td>Низкая ставка часто доступна только при страховании жизни или зарплатном проекте</td>
+          </tr>
+          <tr>
+            <td>Первый взнос</td>
+            <td>Минимум в процентах и как он влияет на ставку</td>
+            <td>Больший взнос = меньше тело кредита = меньше переплата</td>
+          </tr>
+          <tr>
+            <td>Срок</td>
+            <td>Максимальный срок и ограничения по возрасту заёмщика</td>
+            <td>Длинный срок снижает платёж, но резко увеличивает переплату</td>
+          </tr>
+          <tr>
+            <td>Страхование</td>
+            <td>Обязательно ли КАСКО, можно ли отказаться от страхования жизни</td>
+            <td>Полис — ежегодный расход, который нужно закладывать в бюджет</td>
+          </tr>
+          <tr>
+            <td>Комиссии</td>
+            <td>За выдачу, ведение счёта, досрочное погашение, справки</td>
+            <td>Мелкие платежи складываются в десятки тысяч рублей</td>
+          </tr>
+          <tr>
+            <td>Досрочное погашение</td>
+            <td>Разрешено ли, есть ли штраф, нужно ли уведомлять заранее</td>
+            <td>Возможность закрыть долг раньше — главный способ сэкономить</td>
+          </tr>
+          <tr>
+            <td>Требования к авто</td>
+            <td>Новый или подержанный, максимальный возраст и пробег</td>
+            <td>Из-за этого пункта часть банков отпадает сразу</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note reveal">В проекте для сравнения выбраны Сбербанк, ВТБ, Альфа-Банк и Совкомбанк — они работают в Ярославле и активно рекламируют автокредиты.</p>
+  </div>
+</section>
+
+<!-- ============ ЛОВУШКИ ============ -->
+<section id="traps">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Осторожно</span>
+      <h2>6 ловушек, которые увеличивают переплату</h2>
+      <p>Гипотеза проекта подтверждается: банк с самой низкой рекламной ставкой далеко не всегда оказывается самым выгодным.</p>
+    </div>
+
+    <div class="traps">
+      <article class="trap reveal">
+        <div class="ico">🎯</div>
+        <h3>Ставка «от» в рекламе</h3>
+        <p>Минимальный процент доступен единицам — при зарплатном проекте, страховании жизни и идеальной кредитной истории. Считайте по той ставке, которую реально предложили вам.</p>
+      </article>
+
+      <article class="trap reveal">
+        <div class="ico">🛡️</div>
+        <h3>Страховки в теле кредита</h3>
+        <p>Полис, оплаченный в кредит, увеличивает сумму долга — и проценты начисляются уже на него. Уточняйте, что именно включено в сумму кредита.</p>
+      </article>
+
+      <article class="trap reveal">
+        <div class="ico">⏳</div>
+        <h3>Соблазн длинного срока</h3>
+        <p>7 лет вместо 3 — платёж меньше почти вдвое, а переплата больше в 2–3 раза. Удобный платёж не равен выгодному кредиту.</p>
+      </article>
+
+      <article class="trap reveal">
+        <div class="ico">📉</div>
+        <h3>Маленький первый взнос</h3>
+        <p>Взнос 0–10 % повышает ставку и риск. Банк компенсирует свой риск за ваш счёт — буквально в рублях переплаты.</p>
+      </article>
+
+      <article class="trap reveal">
+        <div class="ico">🧾</div>
+        <h3>Допы от автосалона</h3>
+        <p>Дополнительное оборудование, «сервисная карта», помощь на дороге — всё это может быть добавлено в кредит. Соглашайтесь только на то, что нужно вам.</p>
+      </article>
+
+      <article class="trap reveal">
+        <div class="ico">⚠️</div>
+        <h3>Просрочка и штрафы</h3>
+        <p>Пени и штрафы за просрочку, а также испорченная кредитная история обойдутся дороже любого процента. Автоплатёж с запасом дней — обязателен.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ЧЕК-ЛИСТ ============ -->
+<section id="checklist">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Перед подписанием</span>
+      <h2>Чек-лист заёмщика</h2>
+      <p>Отмечайте пункты прямо здесь — браузер посчитает готовность к сделке.</p>
+    </div>
+
+    <div class="checklist-card reveal">
+      <div class="progress-wrap">
+        <div class="progress-top">
+          <span>Готовность к сделке</span>
+          <span id="cnt">0 из 10</span>
+        </div>
+        <div class="progress-track"><div class="progress-bar" id="bar"></div></div>
+      </div>
+
+      <label class="check"><input type="checkbox"><span>Платёж по кредиту не превышает 30 % дохода семьи</span></label>
+      <label class="check"><input type="checkbox"><span>Есть первый взнос не менее 20 % стоимости авто</span></label>
+      <label class="check"><input type="checkbox"><span>Собраны предложения минимум от 3 банков</span></label>
+      <label class="check"><input type="checkbox"><span>Сравнение идёт по ПСК, а не по рекламной ставке</span></label>
+      <label class="check"><input type="checkbox"><span>Посчитана переплата на весь срок кредита</span></label>
+      <label class="check"><input type="checkbox"><span>Понятно, какие страховки обязательны, а какие — добровольны</span></label>
+      <label class="check"><input type="checkbox"><span>В сумму кредита не включены лишние допы от салона</span></label>
+      <label class="check"><input type="checkbox"><span>Проверены все комиссии и условия досрочного погашения</span></label>
+      <label class="check"><input type="checkbox"><span>Есть финансовая подушка на 3–6 месяцев платежей</span></label>
+      <label class="check"><input type="checkbox"><span>Договор прочитан полностью, включая мелкий шрифт</span></label>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="eyebrow">Частые вопросы</span>
+      <h2>Коротко о главном</h2>
+    </div>
+
+    <div class="reveal">
+      <div class="faq-item">
+        <button class="faq-q">Чем автокредит отличается от кредита под залог автомобиля?</button>
+        <div class="faq-a"><div><p>Автокредит — целевой: деньги идут на покупку конкретной машины, и она сразу становится залогом. Кредит под залог авто — это деньги на любые цели, а залогом выступает машина, которая у вас уже есть. Ставки по автокредиту обычно ниже.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Обязательно ли оформлять КАСКО?</button>
+        <div class="faq-a"><div><p>Пока машина в залоге, банк, как правило, требует КАСКО — это защита его залога. Отказ может привести к повышению ставки или требованию досрочно вернуть кредит. Условия всегда прописаны в договоре — читайте их до подписания.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Что такое ПСК и где её найти?</button>
+        <div class="faq-a"><div><p>ПСК — полная стоимость кредита в процентах годовых. Она рассчитывается по формуле Банка России и включает проценты и все обязательные платежи. Указывается в правом верхнем углу первой страницы договора и в индивидуальных условиях.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Можно ли погасить кредит досрочно?</button>
+        <div class="faq-a"><div><p>Да. По закону «О потребительском кредите» заёмщик вправе досрочно вернуть всю сумму или её часть, уведомив банк за 30 дней (договором может быть установлен меньший срок). Штрафы за досрочное погашение не применяются.</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Что будет, если перестать платить?</button>
+        <div class="faq-a"><div><p>Начнут начисляться пени, испортится кредитная история, а банк вправе через суд обратить взыскание на заложенный автомобиль. Именно поэтому платёж должен укладываться в бюджет с запасом, а не «впритык».</p></div></div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q">Стоит ли брать кредит на 7 лет, чтобы платёж был меньше?</button>
+        <div class="faq-a"><div><p>Обычно нет. Машина дешевеет быстрее, чем гасится долг, а сумма процентов за 7 лет может превысить половину стоимости кредита. Оптимально — 3–5 лет и посильный первый взнос.</p></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ФУТЕР ============ -->
+<footer>
+  <div class="wrap">
+    <b>Автокредит: в поисках выгоды и тайна огромной переплаты</b>
+    <p>Индивидуальный проект ученика 9 «В» класса Чайковского Фёдора Сергеевича. Руководитель — учитель обществознания Волкова Ирина Анатольевна. МОУ «Средняя школа № 43 им. А. С. Пушкина», Ярославль, 2026.</p>
+    <p class="disc">Материал носит образовательный характер и не является финансовой рекомендацией. Ставки, тарифы и условия банков меняются — проверяйте актуальные данные на официальных сайтах банков и в договоре.</p>
+  </div>
+</footer>
+
+<!-- ============================================================
+     МОДАЛЬНОЕ ОКНО «МИНИ-ПАМЯТКА»
+     ============================================================ -->
+<div class="memo-modal" id="memoModal" aria-hidden="true">
+  <div class="memo-modal__backdrop" data-close></div>
+
+  <div class="memo-modal__dialog" role="dialog" aria-modal="true" aria-labelledby="memoTitle">
+    <button class="memo-modal__close" type="button" data-close aria-label="Закрыть">×</button>
+
+    <div class="memo">
+      <span class="memo__badge">Памятка</span>
+      <h3 class="memo__title" id="memoTitle">Автокредит без переплат</h3>
+      <p class="memo__sub">8 правил перед подписанием договора</p>
+
+      <ol class="memo__list">
+        <li>Платёж ≤ 30 % дохода семьи</li>
+        <li>Первый взнос ≥ 20 % стоимости</li>
+        <li>Сравнивайте 3–5 банков по <b>ПСК</b>, а не по ставке «от»</li>
+        <li>Считайте переплату за весь срок, а не размер платежа</li>
+        <li>КАСКО обязательно, остальные страховки — добровольны</li>
+        <li>Проверьте комиссии и досрочное погашение без штрафов</li>
+        <li>Читайте договор до подписи, включая мелкий шрифт</li>
+        <li>Автоплатёж с запасом 2–3 дня</li>
+      </ol>
+
+      <div class="memo__formula">P = S · r / (1 − (1 + r)<sup>−n</sup>)</div>
+      <div class="memo__foot">Переплата = P × n − S</div>
+    </div>
+
+    <div class="memo-modal__actions">
+      <button class="btn btn-primary" type="button" id="memoDownload">⬇ Скачать .rar</button>
+      <button class="btn btn-light" type="button" id="memoPrint">🖨 Печать / PDF</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     МЕСТО ДЛЯ ВАШЕГО СКРИПТА
+     ============================================================ -->
+<!-- <script src="ваш-скрипт.js"></script> -->
+
+<script src="AUTO.js"></script>
+</body>
+</html>
